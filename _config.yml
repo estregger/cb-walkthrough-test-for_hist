@@ -35,9 +35,9 @@ author: CollectionBuilder
 # Set the metadata for your collection 
 # This will be the full URL to your CSV file or relative path + filename of CSV in this repository 
 # e.g. relative path "/assets/demo-metadata.csv"
-# e.g. published google sheet "https://docs.google.com/spreadsheets/d/e/2PACX-1vRA9fewBTkE3JoIzf8Mmo1EuxkAu0Cplg_ZwcGNsn0KXe6EzAtDs8rNsIOhPV6gyfZT8t-ZDC7CvwrR/pub?output=csv"
+metadata-csv: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRA9fewBTkE3JoIzf8Mmo1EuxkAu0Cplg_ZwcGNsn0KXe6EzAtDs8rNsIOhPV6gyfZT8t-ZDC7CvwrR/pub?output=csv"
 # e.g. on GitHub use the raw link "https://raw.githubusercontent.com/CollectionBuilder/collectionbuilder-sample-data/main/psychiana_cbdemo_gh.csv"
-metadata-csv: 
+#metadata-csv: /assets/watkins-cbdemo.csv
 
 ##########
 # Site/Organization Branding 
